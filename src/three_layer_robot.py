@@ -290,8 +290,9 @@ class RobotSimulation:
         
         # Schedule events
         for event_config in scenario_config.get('events', []):
-            event_type = event_config.pop('type')
-            self.environment.schedule_event(event_type, **event_config)
+            event_config_copy = event_config.copy()
+            event_type = event_config_copy.pop('type')
+            self.environment.schedule_event(event_type, **event_config_copy)
         
         # Set robot initial pose
         self.robot.set_initial_pose(

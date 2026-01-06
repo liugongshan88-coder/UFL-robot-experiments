@@ -1,0 +1,572 @@
+[
+  {
+    "scenario": "surprise_obstacle",
+    "timestamp": "2026-01-06T08:45:23.389327",
+    "num_runs": 5,
+    "runs": [
+      {
+        "run_id": 0,
+        "success": true,
+        "metrics": {
+          "path_length": 13.659814629291457,
+          "euclidean_distance": 11.140811737233216,
+          "optimality_ratio": 1.2261057565072966,
+          "completion_time": 14.379999999999738,
+          "average_jerk": 0.06373835412750575,
+          "average_danger_level": 0.08863187194508176,
+          "stuck_events": 0,
+          "override_events": 8,
+          "task_completed": true,
+          "steps_taken": 1438
+        },
+        "num_steps": 1438,
+        "completion_time": 14.379999999999738
+      },
+      {
+        "run_id": 1,
+        "success": false,
+        "metrics": {
+          "path_length": 21.803111407853685,
+          "euclidean_distance": 5.245813028377652,
+          "optimality_ratio": 4.156287525617188,
+          "completion_time": 20.000000000000327,
+          "average_jerk": 0.2038739170318181,
+          "average_danger_level": 0.19478105696140005,
+          "stuck_events": 0,
+          "override_events": 43,
+          "task_completed": false,
+          "steps_taken": 2000
+        },
+        "num_steps": 2000,
+        "completion_time": 20.000000000000327
+      },
+      {
+        "run_id": 2,
+        "success": true,
+        "metrics": {
+          "path_length": 16.190600533235916,
+          "euclidean_distance": 11.113446656808584,
+          "optimality_ratio": 1.4568476887833135,
+          "completion_time": 15.729999999999709,
+          "average_jerk": 0.12177888375754774,
+          "average_danger_level": 0.08883496525489351,
+          "stuck_events": 0,
+          "override_events": 27,
+          "task_completed": true,
+          "steps_taken": 1573
+        },
+        "num_steps": 1573,
+        "completion_time": 15.729999999999709
+      },
+      {
+        "run_id": 3,
+        "success": true,
+        "metrics": {
+          "path_length": 13.42056069445015,
+          "euclidean_distance": 11.129026195518936,
+          "optimality_ratio": 1.2059060022653099,
+          "completion_time": 13.509999999999756,
+          "average_jerk": 0.05952946748085744,
+          "average_danger_level": 0.077680587256551,
+          "stuck_events": 0,
+          "override_events": 12,
+          "task_completed": true,
+          "steps_taken": 1351
+        },
+        "num_steps": 1351,
+        "completion_time": 13.509999999999756
+      },
+      {
+        "run_id": 4,
+        "success": true,
+        "metrics": {
+          "path_length": 16.069218903063792,
+          "euclidean_distance": 11.265503944474208,
+          "optimality_ratio": 1.4264091119098778,
+          "completion_time": 16.849999999999834,
+          "average_jerk": 0.10826342636502767,
+          "average_danger_level": 0.118599798228943,
+          "stuck_events": 0,
+          "override_events": 16,
+          "task_completed": true,
+          "steps_taken": 1685
+        },
+        "num_steps": 1685,
+        "completion_time": 16.849999999999834
+      }
+    ],
+    "statistics": {
+      "success_rate": 0.8,
+      "successful_runs": 4,
+      "total_runs": 5,
+      "avg_completion_time": 15.117499999999758,
+      "min_completion_time": 13.509999999999756,
+      "max_completion_time": 16.849999999999834,
+      "std_completion_time": 1.2752132174660284,
+      "avg_path_length": 14.835048690010328,
+      "min_path_length": 13.42056069445015,
+      "max_path_length": 16.190600533235916,
+      "avg_optimality_ratio": 1.3288171398664494,
+      "min_optimality_ratio": 1.2059060022653099,
+      "max_optimality_ratio": 1.4568476887833135,
+      "avg_danger_level": 0.09343680567136732,
+      "max_danger_level": 0.118599798228943
+    }
+  },
+  {
+    "scenario": "moving_maze",
+    "timestamp": "2026-01-06T08:45:27.123013",
+    "num_runs": 5,
+    "runs": [
+      {
+        "run_id": 0,
+        "success": true,
+        "metrics": {
+          "path_length": 8.327775361397277,
+          "euclidean_distance": 7.830831412844836,
+          "optimality_ratio": 1.063459785927395,
+          "completion_time": 9.10999999999985,
+          "average_jerk": 0.07873888632771364,
+          "average_danger_level": 0.06476534874979237,
+          "stuck_events": 0,
+          "override_events": 5,
+          "task_completed": true,
+          "steps_taken": 911
+        },
+        "num_steps": 911,
+        "completion_time": 9.10999999999985
+      },
+      {
+        "run_id": 1,
+        "success": true,
+        "metrics": {
+          "path_length": 8.332625788756006,
+          "euclidean_distance": 7.800575722568318,
+          "optimality_ratio": 1.0682063756450706,
+          "completion_time": 9.289999999999846,
+          "average_jerk": 0.034409107204295006,
+          "average_danger_level": 0.07406151494990791,
+          "stuck_events": 0,
+          "override_events": 3,
+          "task_completed": true,
+          "steps_taken": 929
+        },
+        "num_steps": 929,
+        "completion_time": 9.289999999999846
+      },
+      {
+        "run_id": 2,
+        "success": true,
+        "metrics": {
+          "path_length": 13.646286188703288,
+          "euclidean_distance": 7.838669432497501,
+          "optimality_ratio": 1.7408929621697853,
+          "completion_time": 13.869999999999749,
+          "average_jerk": 0.13976387680504035,
+          "average_danger_level": 0.143408708255935,
+          "stuck_events": 0,
+          "override_events": 15,
+          "task_completed": true,
+          "steps_taken": 1387
+        },
+        "num_steps": 1387,
+        "completion_time": 13.869999999999749
+      },
+      {
+        "run_id": 3,
+        "success": true,
+        "metrics": {
+          "path_length": 17.88309138023029,
+          "euclidean_distance": 7.804276219607124,
+          "optimality_ratio": 2.291447481555575,
+          "completion_time": 16.479999999999777,
+          "average_jerk": 0.18496363259789086,
+          "average_danger_level": 0.17130776174417198,
+          "stuck_events": 0,
+          "override_events": 28,
+          "task_completed": true,
+          "steps_taken": 1648
+        },
+        "num_steps": 1648,
+        "completion_time": 16.479999999999777
+      },
+      {
+        "run_id": 4,
+        "success": true,
+        "metrics": {
+          "path_length": 7.958604070321734,
+          "euclidean_distance": 7.802353415804079,
+          "optimality_ratio": 1.0200259621892032,
+          "completion_time": 9.08999999999985,
+          "average_jerk": 0.023415323845980995,
+          "average_danger_level": 0.0614019865683536,
+          "stuck_events": 0,
+          "override_events": 2,
+          "task_completed": true,
+          "steps_taken": 909
+        },
+        "num_steps": 909,
+        "completion_time": 9.08999999999985
+      }
+    ],
+    "statistics": {
+      "success_rate": 1.0,
+      "successful_runs": 5,
+      "total_runs": 5,
+      "avg_completion_time": 11.567999999999813,
+      "min_completion_time": 9.08999999999985,
+      "max_completion_time": 16.479999999999777,
+      "std_completion_time": 3.0593620249979843,
+      "avg_path_length": 11.229676557881719,
+      "min_path_length": 7.958604070321734,
+      "max_path_length": 17.88309138023029,
+      "avg_optimality_ratio": 1.436806513497406,
+      "min_optimality_ratio": 1.0200259621892032,
+      "max_optimality_ratio": 2.291447481555575,
+      "avg_danger_level": 0.10298906405363217,
+      "max_danger_level": 0.17130776174417198
+    }
+  },
+  {
+    "scenario": "local_minimum_trap",
+    "timestamp": "2026-01-06T08:45:30.280555",
+    "num_runs": 5,
+    "runs": [
+      {
+        "run_id": 0,
+        "success": true,
+        "metrics": {
+          "path_length": 9.209962008121819,
+          "euclidean_distance": 5.85701659315791,
+          "optimality_ratio": 1.5724661675731986,
+          "completion_time": 8.299999999999867,
+          "average_jerk": 0.1545352132055398,
+          "average_danger_level": 0.11390357594109474,
+          "stuck_events": 0,
+          "override_events": 24,
+          "task_completed": true,
+          "steps_taken": 830
+        },
+        "num_steps": 830,
+        "completion_time": 8.299999999999867
+      },
+      {
+        "run_id": 1,
+        "success": true,
+        "metrics": {
+          "path_length": 7.385702788091686,
+          "euclidean_distance": 5.851732792654348,
+          "optimality_ratio": 1.2621392308315396,
+          "completion_time": 6.619999999999903,
+          "average_jerk": 0.1496637444184859,
+          "average_danger_level": 0.11803894631437778,
+          "stuck_events": 0,
+          "override_events": 20,
+          "task_completed": true,
+          "steps_taken": 662
+        },
+        "num_steps": 662,
+        "completion_time": 6.619999999999903
+      },
+      {
+        "run_id": 2,
+        "success": true,
+        "metrics": {
+          "path_length": 8.458058997709376,
+          "euclidean_distance": 5.8032622420377065,
+          "optimality_ratio": 1.457466022985283,
+          "completion_time": 7.209999999999891,
+          "average_jerk": 0.15319591679076217,
+          "average_danger_level": 0.13645667904872588,
+          "stuck_events": 0,
+          "override_events": 22,
+          "task_completed": true,
+          "steps_taken": 721
+        },
+        "num_steps": 721,
+        "completion_time": 7.209999999999891
+      },
+      {
+        "run_id": 3,
+        "success": true,
+        "metrics": {
+          "path_length": 14.901332027802116,
+          "euclidean_distance": 6.104041804408106,
+          "optimality_ratio": 2.441223383466601,
+          "completion_time": 13.049999999999766,
+          "average_jerk": 0.21149753585905076,
+          "average_danger_level": 0.20210945417107973,
+          "stuck_events": 0,
+          "override_events": 34,
+          "task_completed": true,
+          "steps_taken": 1305
+        },
+        "num_steps": 1305,
+        "completion_time": 13.049999999999766
+      },
+      {
+        "run_id": 4,
+        "success": true,
+        "metrics": {
+          "path_length": 10.783075899699401,
+          "euclidean_distance": 5.802159119671822,
+          "optimality_ratio": 1.8584588631292902,
+          "completion_time": 10.849999999999813,
+          "average_jerk": 0.12422740705847955,
+          "average_danger_level": 0.14762925542196206,
+          "stuck_events": 0,
+          "override_events": 19,
+          "task_completed": true,
+          "steps_taken": 1085
+        },
+        "num_steps": 1085,
+        "completion_time": 10.849999999999813
+      }
+    ],
+    "statistics": {
+      "success_rate": 1.0,
+      "successful_runs": 5,
+      "total_runs": 5,
+      "avg_completion_time": 9.205999999999847,
+      "min_completion_time": 6.619999999999903,
+      "max_completion_time": 13.049999999999766,
+      "std_completion_time": 2.407127748998742,
+      "avg_path_length": 10.147626344284879,
+      "min_path_length": 7.385702788091686,
+      "max_path_length": 14.901332027802116,
+      "avg_optimality_ratio": 1.7183507335971826,
+      "min_optimality_ratio": 1.2621392308315396,
+      "max_optimality_ratio": 2.441223383466601,
+      "avg_danger_level": 0.14362758217944802,
+      "max_danger_level": 0.20210945417107973
+    }
+  },
+  {
+    "scenario": "complex_dynamic",
+    "timestamp": "2026-01-06T08:45:32.303653",
+    "num_runs": 5,
+    "runs": [
+      {
+        "run_id": 0,
+        "success": true,
+        "metrics": {
+          "path_length": 14.302323133369098,
+          "euclidean_distance": 11.144604458165306,
+          "optimality_ratio": 1.283340463424861,
+          "completion_time": 15.19999999999972,
+          "average_jerk": 0.06608849336247527,
+          "average_danger_level": 0.12048151817343918,
+          "stuck_events": 0,
+          "override_events": 7,
+          "task_completed": true,
+          "steps_taken": 1520
+        },
+        "num_steps": 1520,
+        "completion_time": 15.19999999999972
+      },
+      {
+        "run_id": 1,
+        "success": true,
+        "metrics": {
+          "path_length": 17.061147226837555,
+          "euclidean_distance": 11.23570131109471,
+          "optimality_ratio": 1.5184762602681723,
+          "completion_time": 17.07999999999987,
+          "average_jerk": 0.1409124171773901,
+          "average_danger_level": 0.14690422399717226,
+          "stuck_events": 0,
+          "override_events": 22,
+          "task_completed": true,
+          "steps_taken": 1708
+        },
+        "num_steps": 1708,
+        "completion_time": 17.07999999999987
+      },
+      {
+        "run_id": 2,
+        "success": true,
+        "metrics": {
+          "path_length": 20.8529905559419,
+          "euclidean_distance": 11.132288038650731,
+          "optimality_ratio": 1.8731988078589585,
+          "completion_time": 17.539999999999942,
+          "average_jerk": 0.22034352528861637,
+          "average_danger_level": 0.1464104842603571,
+          "stuck_events": 0,
+          "override_events": 57,
+          "task_completed": true,
+          "steps_taken": 1754
+        },
+        "num_steps": 1754,
+        "completion_time": 17.539999999999942
+      },
+      {
+        "run_id": 3,
+        "success": true,
+        "metrics": {
+          "path_length": 31.264256124705774,
+          "euclidean_distance": 11.207909984021741,
+          "optimality_ratio": 2.7894811235810875,
+          "completion_time": 27.710000000001532,
+          "average_jerk": 0.1902872683921947,
+          "average_danger_level": 0.1937775226905423,
+          "stuck_events": 0,
+          "override_events": 80,
+          "task_completed": true,
+          "steps_taken": 2771
+        },
+        "num_steps": 2771,
+        "completion_time": 27.710000000001532
+      },
+      {
+        "run_id": 4,
+        "success": true,
+        "metrics": {
+          "path_length": 23.720924151675135,
+          "euclidean_distance": 11.184739129663667,
+          "optimality_ratio": 2.120829261715573,
+          "completion_time": 22.97000000000079,
+          "average_jerk": 0.18405725417064817,
+          "average_danger_level": 0.1740648548441369,
+          "stuck_events": 0,
+          "override_events": 45,
+          "task_completed": true,
+          "steps_taken": 2297
+        },
+        "num_steps": 2297,
+        "completion_time": 22.97000000000079
+      }
+    ],
+    "statistics": {
+      "success_rate": 1.0,
+      "successful_runs": 5,
+      "total_runs": 5,
+      "avg_completion_time": 20.10000000000037,
+      "min_completion_time": 15.19999999999972,
+      "max_completion_time": 27.710000000001532,
+      "std_completion_time": 4.600717335373511,
+      "avg_path_length": 21.44032823850589,
+      "min_path_length": 14.302323133369098,
+      "max_path_length": 31.264256124705774,
+      "avg_optimality_ratio": 1.9170651833697303,
+      "min_optimality_ratio": 1.283340463424861,
+      "max_optimality_ratio": 2.7894811235810875,
+      "avg_danger_level": 0.15632772079312957,
+      "max_danger_level": 0.1937775226905423
+    }
+  },
+  {
+    "scenario": "narrow_corridor",
+    "timestamp": "2026-01-06T08:45:37.588533",
+    "num_runs": 5,
+    "runs": [
+      {
+        "run_id": 0,
+        "success": true,
+        "metrics": {
+          "path_length": 7.809736702958714,
+          "euclidean_distance": 7.802158170341261,
+          "optimality_ratio": 1.0009712096936267,
+          "completion_time": 8.969999999999853,
+          "average_jerk": 0.007861216526735071,
+          "average_danger_level": 0.02768388042920268,
+          "stuck_events": 0,
+          "override_events": 0,
+          "task_completed": true,
+          "steps_taken": 897
+        },
+        "num_steps": 897,
+        "completion_time": 8.969999999999853
+      },
+      {
+        "run_id": 1,
+        "success": true,
+        "metrics": {
+          "path_length": 8.911043849626012,
+          "euclidean_distance": 7.840779815721028,
+          "optimality_ratio": 1.1364995475653483,
+          "completion_time": 10.729999999999816,
+          "average_jerk": 0.05930817150210899,
+          "average_danger_level": 0.071345680985207,
+          "stuck_events": 0,
+          "override_events": 2,
+          "task_completed": true,
+          "steps_taken": 1073
+        },
+        "num_steps": 1073,
+        "completion_time": 10.729999999999816
+      },
+      {
+        "run_id": 2,
+        "success": true,
+        "metrics": {
+          "path_length": 8.291443087388236,
+          "euclidean_distance": 7.801337871556313,
+          "optimality_ratio": 1.0628230902286329,
+          "completion_time": 9.309999999999846,
+          "average_jerk": 0.03893407174845653,
+          "average_danger_level": 0.037619491483325204,
+          "stuck_events": 0,
+          "override_events": 2,
+          "task_completed": true,
+          "steps_taken": 931
+        },
+        "num_steps": 931,
+        "completion_time": 9.309999999999846
+      },
+      {
+        "run_id": 3,
+        "success": true,
+        "metrics": {
+          "path_length": 22.110089202881166,
+          "euclidean_distance": 7.831477213128746,
+          "optimality_ratio": 2.8232331880609274,
+          "completion_time": 18.67000000000012,
+          "average_jerk": 0.2240151229114873,
+          "average_danger_level": 0.1798224696890018,
+          "stuck_events": 0,
+          "override_events": 61,
+          "task_completed": true,
+          "steps_taken": 1867
+        },
+        "num_steps": 1867,
+        "completion_time": 18.67000000000012
+      },
+      {
+        "run_id": 4,
+        "success": true,
+        "metrics": {
+          "path_length": 18.7075208549674,
+          "euclidean_distance": 7.857666923825526,
+          "optimality_ratio": 2.3807980989173174,
+          "completion_time": 17.930000000000003,
+          "average_jerk": 0.16120843837650997,
+          "average_danger_level": 0.1460995124517927,
+          "stuck_events": 0,
+          "override_events": 49,
+          "task_completed": true,
+          "steps_taken": 1793
+        },
+        "num_steps": 1793,
+        "completion_time": 17.930000000000003
+      }
+    ],
+    "statistics": {
+      "success_rate": 1.0,
+      "successful_runs": 5,
+      "total_runs": 5,
+      "avg_completion_time": 13.121999999999929,
+      "min_completion_time": 8.969999999999853,
+      "max_completion_time": 18.67000000000012,
+      "std_completion_time": 4.275260927709667,
+      "avg_path_length": 13.165966739564306,
+      "min_path_length": 7.809736702958714,
+      "max_path_length": 22.110089202881166,
+      "avg_optimality_ratio": 1.6808650268931706,
+      "min_optimality_ratio": 1.0009712096936267,
+      "max_optimality_ratio": 2.8232331880609274,
+      "avg_danger_level": 0.09251420700770588,
+      "max_danger_level": 0.1798224696890018
+    }
+  }
+]

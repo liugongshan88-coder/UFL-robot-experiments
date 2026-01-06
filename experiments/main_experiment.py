@@ -20,8 +20,10 @@ from scenarios import ScenarioLibrary
 class ExperimentRunner:
     """Runs experiments and collects results"""
     
-    def __init__(self, results_dir: str = '../results'):
+    def __init__(self, results_dir: str = None):
         """Initialize experiment runner"""
+        if results_dir is None:
+            results_dir = os.path.join(os.path.dirname(__file__), '..', 'results')
         self.results_dir = Path(results_dir)
         self.results_dir.mkdir(exist_ok=True)
         self.experiments = []
