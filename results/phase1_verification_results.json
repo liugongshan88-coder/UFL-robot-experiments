@@ -1,0 +1,304 @@
+{
+  "timestamp": "2026-01-06T09:15:34.324078",
+  "phase": "phase1_optimized",
+  "escape_conditions": {
+    "speed_threshold": 0.05,
+    "time_threshold": 1.0
+  },
+  "progress_monitor": {
+    "expected_speed": 0.3,
+    "replan_threshold": 2.5
+  },
+  "scenarios": {
+    "surprise_obstacle": {
+      "scenario": "surprise_obstacle",
+      "num_runs": 5,
+      "runs": [
+        {
+          "run_id": 0,
+          "success": true,
+          "completion_time": 16.74999999999982,
+          "path_length": 18.828847005940126,
+          "danger_level": 0.12479937973882582,
+          "stuck_events": 0,
+          "override_events": 47
+        },
+        {
+          "run_id": 1,
+          "success": false,
+          "completion_time": 20.000000000000327,
+          "path_length": 23.397195086034856,
+          "danger_level": 0.17401798596216253,
+          "stuck_events": 0,
+          "override_events": 66
+        },
+        {
+          "run_id": 2,
+          "success": false,
+          "completion_time": 20.000000000000327,
+          "path_length": 21.85668074461126,
+          "danger_level": 0.1469484149241714,
+          "stuck_events": 0,
+          "override_events": 50
+        },
+        {
+          "run_id": 3,
+          "success": false,
+          "completion_time": 20.000000000000327,
+          "path_length": 22.399946547830318,
+          "danger_level": 0.1478655531006673,
+          "stuck_events": 0,
+          "override_events": 45
+        },
+        {
+          "run_id": 4,
+          "success": true,
+          "completion_time": 16.30999999999975,
+          "path_length": 16.709929609264183,
+          "danger_level": 0.14108314195928,
+          "stuck_events": 0,
+          "override_events": 26
+        }
+      ],
+      "summary": {
+        "success_rate": 0.4,
+        "num_successes": 2,
+        "avg_completion_time": 16.529999999999784,
+        "avg_path_length": 17.769388307602156,
+        "avg_danger_level": 0.13294126084905292
+      }
+    },
+    "narrow_corridor": {
+      "scenario": "narrow_corridor",
+      "num_runs": 5,
+      "runs": [
+        {
+          "run_id": 0,
+          "success": true,
+          "completion_time": 8.939999999999854,
+          "path_length": 7.807470560145777,
+          "danger_level": 0.029357598774107246,
+          "stuck_events": 0,
+          "override_events": 0
+        },
+        {
+          "run_id": 1,
+          "success": true,
+          "completion_time": 17.46999999999993,
+          "path_length": 19.11978713401119,
+          "danger_level": 0.18696321045113867,
+          "stuck_events": 0,
+          "override_events": 51
+        },
+        {
+          "run_id": 2,
+          "success": true,
+          "completion_time": 10.789999999999814,
+          "path_length": 10.38115975078928,
+          "danger_level": 0.08302220684586001,
+          "stuck_events": 0,
+          "override_events": 10
+        },
+        {
+          "run_id": 3,
+          "success": true,
+          "completion_time": 9.209999999999848,
+          "path_length": 7.812173240695076,
+          "danger_level": 0.04345732694010778,
+          "stuck_events": 0,
+          "override_events": 0
+        },
+        {
+          "run_id": 4,
+          "success": true,
+          "completion_time": 9.019999999999852,
+          "path_length": 7.851025505689364,
+          "danger_level": 0.034825001654106666,
+          "stuck_events": 0,
+          "override_events": 0
+        }
+      ],
+      "summary": {
+        "success_rate": 1.0,
+        "num_successes": 5,
+        "avg_completion_time": 11.08599999999986,
+        "avg_path_length": 10.594323238266137,
+        "avg_danger_level": 0.07552506893306407
+      }
+    },
+    "local_minimum_trap": {
+      "scenario": "local_minimum_trap",
+      "num_runs": 5,
+      "runs": [
+        {
+          "run_id": 0,
+          "success": true,
+          "completion_time": 9.929999999999833,
+          "path_length": 10.59468970110245,
+          "danger_level": 0.16982214767499845,
+          "stuck_events": 0,
+          "override_events": 23
+        },
+        {
+          "run_id": 1,
+          "success": true,
+          "completion_time": 9.15999999999985,
+          "path_length": 9.801068215789227,
+          "danger_level": 0.14336296161248405,
+          "stuck_events": 0,
+          "override_events": 19
+        },
+        {
+          "run_id": 2,
+          "success": true,
+          "completion_time": 7.25999999999989,
+          "path_length": 7.8495730828876935,
+          "danger_level": 0.15276560738399836,
+          "stuck_events": 0,
+          "override_events": 14
+        },
+        {
+          "run_id": 3,
+          "success": true,
+          "completion_time": 11.889999999999791,
+          "path_length": 12.968213484293111,
+          "danger_level": 0.1716848849516902,
+          "stuck_events": 0,
+          "override_events": 40
+        },
+        {
+          "run_id": 4,
+          "success": true,
+          "completion_time": 7.599999999999882,
+          "path_length": 7.965268853295319,
+          "danger_level": 0.11536335719199654,
+          "stuck_events": 0,
+          "override_events": 11
+        }
+      ],
+      "summary": {
+        "success_rate": 1.0,
+        "num_successes": 5,
+        "avg_completion_time": 9.16799999999985,
+        "avg_path_length": 9.83576266747356,
+        "avg_danger_level": 0.1505997917630335
+      }
+    },
+    "moving_maze": {
+      "scenario": "moving_maze",
+      "num_runs": 5,
+      "runs": [
+        {
+          "run_id": 0,
+          "success": true,
+          "completion_time": 13.31999999999976,
+          "path_length": 12.964713284612744,
+          "danger_level": 0.16199910131378975,
+          "stuck_events": 0,
+          "override_events": 7
+        },
+        {
+          "run_id": 1,
+          "success": true,
+          "completion_time": 9.709999999999837,
+          "path_length": 9.021347219406785,
+          "danger_level": 0.08060083675682585,
+          "stuck_events": 0,
+          "override_events": 4
+        },
+        {
+          "run_id": 2,
+          "success": true,
+          "completion_time": 9.059999999999851,
+          "path_length": 8.447686806732166,
+          "danger_level": 0.06348019870171215,
+          "stuck_events": 0,
+          "override_events": 7
+        },
+        {
+          "run_id": 3,
+          "success": true,
+          "completion_time": 11.739999999999794,
+          "path_length": 11.03082773842046,
+          "danger_level": 0.10172032125258679,
+          "stuck_events": 0,
+          "override_events": 11
+        },
+        {
+          "run_id": 4,
+          "success": true,
+          "completion_time": 12.019999999999788,
+          "path_length": 11.328997104587572,
+          "danger_level": 0.13817026332520937,
+          "stuck_events": 0,
+          "override_events": 11
+        }
+      ],
+      "summary": {
+        "success_rate": 1.0,
+        "num_successes": 5,
+        "avg_completion_time": 11.169999999999806,
+        "avg_path_length": 10.558714430751944,
+        "avg_danger_level": 0.10919414427002479
+      }
+    },
+    "complex_dynamic": {
+      "scenario": "complex_dynamic",
+      "num_runs": 5,
+      "runs": [
+        {
+          "run_id": 0,
+          "success": true,
+          "completion_time": 16.219999999999736,
+          "path_length": 16.970921503464993,
+          "danger_level": 0.13360846332272908,
+          "stuck_events": 0,
+          "override_events": 24
+        },
+        {
+          "run_id": 1,
+          "success": true,
+          "completion_time": 27.090000000001435,
+          "path_length": 30.471426062691897,
+          "danger_level": 0.21112960094395136,
+          "stuck_events": 0,
+          "override_events": 68
+        },
+        {
+          "run_id": 2,
+          "success": false,
+          "completion_time": 30.00000000000189,
+          "path_length": 33.649474091688134,
+          "danger_level": 0.22622958620808553,
+          "stuck_events": 0,
+          "override_events": 78
+        },
+        {
+          "run_id": 3,
+          "success": true,
+          "completion_time": 15.099999999999723,
+          "path_length": 14.085189551548822,
+          "danger_level": 0.07721321548271795,
+          "stuck_events": 0,
+          "override_events": 12
+        },
+        {
+          "run_id": 4,
+          "success": true,
+          "completion_time": 22.3900000000007,
+          "path_length": 23.757783958691103,
+          "danger_level": 0.1775469386570723,
+          "stuck_events": 0,
+          "override_events": 46
+        }
+      ],
+      "summary": {
+        "success_rate": 0.8,
+        "num_successes": 4,
+        "avg_completion_time": 20.200000000000397,
+        "avg_path_length": 21.321330269099203,
+        "avg_danger_level": 0.14987455460161767
+      }
+    }
+  }
+}
