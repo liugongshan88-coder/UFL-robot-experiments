@@ -137,3 +137,4 @@ Thumbs.db
 results/*.json
 results/visualizations/*.png
 *.tmp
+results/*.json
